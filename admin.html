@@ -139,7 +139,17 @@
     .pgrid.sm .pc-meta{font-size:11px;margin-top:2px}
     .pgrid.sm .pc-btns{gap:4px;padding-top:6px} .pgrid.sm .pc-btns .btn{font-size:12px;padding:2px 7px}
     @media (max-width:900px){ .pgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:4px 12px 14px} }
-    @media (max-width:520px){ .pgrid.sm{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:4px 8px 12px} }
+    @media (max-width:520px){
+      .pgrid.sm{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:4px 6px 10px}
+      .pgrid.sm .pcard{border-radius:10px}
+      .pgrid.sm .pc-b{padding:5px 6px 7px;gap:2px}
+      .pgrid.sm .pc-nm{font-size:12.5px!important;line-height:1.25}
+      .pgrid.sm .pc-nm .badge{font-size:9px;padding:0 4px;margin-left:2px}
+      .pgrid.sm .pc-lat{font-size:9.5px}
+      .pgrid.sm .pc-meta{font-size:9px;flex-wrap:wrap;gap:0 6px}
+      .pgrid.sm .pc-tag{font-size:9px;padding:1px 4px}
+      .pgrid.sm .pc-btns{gap:3px;padding-top:4px} .pgrid.sm .pc-btns .btn{font-size:10.5px;padding:2px 5px}
+    }
     @media (max-width:520px){ .pgrid{grid-template-columns:minmax(0,1fr)} }
     /* 手機:分頁可以左右滑、搜尋框滿寬、按鈕好按 */
     @media (max-width:640px){
