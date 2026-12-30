@@ -9,7 +9,7 @@ window.SHOP_CONFIG = {
   // ── 總開關:要不要開放購買功能 ──
   // true = 開啟(顯示價格、加入購物車、結帳)
   // false = 關閉(整個購物功能都不出現,網站回到純展示)
-  enabled: true,
+  enabled: false,      // 2026-12-30 先關閉:還沒有要開放販售。要開放時改回 true(index.html 的 shop-config.js?v= 也要 +1)
 
   // ── Web3Forms access key(訂單會寄到這組 key 綁定的信箱)──
   // 到 https://web3forms.com 用你的 email 免費申請,把拿到的 key 貼在這裡。
