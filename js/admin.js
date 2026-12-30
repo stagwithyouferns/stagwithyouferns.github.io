@@ -7,7 +7,7 @@
   var A = window.SWFAuth, E = window.SWFEdit, CFG = window.SWF_BACKEND || {};
   var root = document.getElementById('root');
   var st = { tab: 'plants', q: '', qs: '', inKind: 'all', only: 'all', plants: [], inbox: [], runs: [], pending: null, err: '', inq: [], inqOnly: 'new', busy: false, cm: [], cmOnly: 'all', views: {}, auc: [], aucOk: true, mOnly: 'all', mOk: true, gh: [], ghOk: true, ghSec: null, cp: null, cpLite: [], cpOk: true, cpOnly: 'todo', cpLast: '', cpLoading: false, cpSel: {}, cpAnchor: '', cpShown: [] };
-  try { st.pSize = localStorage.getItem('swf_admin_psize') || 's'; } catch (e) { st.pSize = 's'; }      // 植物分頁的卡片大小:s 小(一排很多張,好排序)/ l 大(一排 3 張,和網站一樣)
+  try { st.pSize = localStorage.getItem('swf_admin_psize') || 's'; } catch (e) { st.pSize = 's'; }      // 植物分頁的卡片大小:s 小(縮小,一樣一排 3 張,好排序)/ l 大(一排 3 張,和網站一樣大)
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
   function when(iso) { if (!iso) return ''; var d = new Date(iso); return d.getFullYear() + '.' + ('0' + (d.getMonth() + 1)).slice(-2) + '.' + ('0' + d.getDate()).slice(-2) + ' ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
@@ -163,7 +163,7 @@
       '<span class="chip' + (st.only === 'all' ? ' on' : '') + '" data-only="all">全部 ' + st.plants.length + '</span>' +
       '<span class="chip' + (st.only === 'nonote' ? ' on' : '') + '" data-only="nonote">缺介紹 ' + missing + '</span>' +
       '<span class="chip' + (st.only === 'hot' ? ' on' : '') + '" data-only="hot">依瀏覽數排序</span>' +
-      '<span class="sp"></span><span class="chip' + (st.pSize !== 'l' ? ' on' : '') + '" data-a="pg-size" data-s="s" title="一排很多張,拖動排序比較方便">小卡片</span>' +
+      '<span class="sp"></span><span class="chip' + (st.pSize !== 'l' ? ' on' : '') + '" data-a="pg-size" data-s="s" title="卡片縮小,一樣一排 3 張(和網站分類頁的排法相同),一個畫面看得到比較多排">小卡片</span>' +
       '<span class="chip' + (st.pSize === 'l' ? ' on' : '') + '" data-a="pg-size" data-s="l" title="一排 3 張,和網站分類頁一樣">大卡片</span>' +
       '<button class="btn sm" data-a="pg-all" data-on="1">全部展開</button><button class="btn sm" data-a="pg-all" data-on="0">全部收合</button></div>' +
       (qs ? '<div class="tools"><span class="mute">「' + esc(st.qs.trim()) + '」:' + list.length + ' 株、' + nHit + ' 個個體符合(來源 · 母株文字只有你看得到)</span></div>' : '') +
