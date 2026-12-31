@@ -3355,7 +3355,7 @@
       "name": "雷電 x 野銀",
       "latin": "(P. bifurcatum ‘Mt.Lewis’ x P. veitchii ‘Wild’) ‘Rydeen’ x P. veitchii ‘Wild’",
       "category": "鹿角蕨",
-      "date": "2026.08.22",
+      "date": "2025.11.07",
       "note": "",
       "cover": "1vsGmcoZKmp44rRCLVu-NTcf5O_pHYA_n",
       "individuals": [
@@ -3418,7 +3418,8 @@
               "photo": "1vsGmcoZKmp44rRCLVu-NTcf5O_pHYA_n"
             }
           ],
-          "id": "PL-024-001"
+          "id": "PL-024-001",
+          "acquired": "2025.11.07"
         }
       ],
       "pid": "PL-024",
@@ -3850,7 +3851,7 @@
       "name": "爆米花",
       "latin": "Platycerium bifurcatum ‘Popcorn’",
       "category": "鹿角蕨",
-      "date": "2026.01.20",
+      "date": "2025.11.07",
       "note": "",
       "cover": "16t3Q-4IhN5Q-tvOnvhiZXD66OKDlRY55",
       "individuals": [
@@ -3883,7 +3884,8 @@
               "photo": "16t3Q-4IhN5Q-tvOnvhiZXD66OKDlRY55"
             }
           ],
-          "id": "PL-003-002"
+          "id": "PL-003-002",
+          "acquired": "2025.11.07"
         }
       ],
       "pid": "PL-003",
@@ -8125,7 +8127,7 @@
       "name": "梅里迪棒槌",
       "latin": "Pachypodium meridionale",
       "category": "棒槌",
-      "date": "2026.06.27",
+      "date": "2026.06.17",
       "note": "",
       "cover": "1lWXStpGKSaASXkNjKoHE6Gf1XMQUm0cJ",
       "individuals": [
@@ -8147,7 +8149,8 @@
             }
           ],
           "id": "PA-006-099",
-          "folder": "1217-5y5kt9rxfrS_P0eql8bzaVuBjDeA"
+          "folder": "1217-5y5kt9rxfrS_P0eql8bzaVuBjDeA",
+          "acquired": "2026.06.17"
         }
       ],
       "pid": "PA-006",
@@ -17178,6 +17181,14 @@
           "id": "PA-016-004",
           "folder": "1ruhIPfOHV8g3PSSKOIG_DZHdGD9rXhIC",
           "acquired": "2026.06.02"
+        },
+        {
+          "label": "#05",
+          "name": "",
+          "cover": "",
+          "timeline": [],
+          "id": "PA-016-005",
+          "folder": "1o8JkTon8tq3bk4CfPe1aGUoRaLp920-5"
         }
       ],
       "pid": "PA-016",
