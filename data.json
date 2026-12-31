@@ -171,6 +171,12 @@
               "photo": "11vlF5JVDJqEKRfycH1OUM6jYp1f8x1Zz"
             },
             {
+              "date": "2025.10.17",
+              "tag": "#02",
+              "note": "",
+              "photo": "1PZixKjDmkZ7mvW1QP7M4I7yqfhYCmFPA"
+            },
+            {
               "date": "2026.01.04",
               "tag": "#02",
               "note": "",
@@ -241,12 +247,6 @@
               "tag": "#02",
               "note": "",
               "photo": "1KJvLUZwKb-CLFAYbla07MaCwAUw2PAn4"
-            },
-            {
-              "date": "2026.12.21",
-              "tag": "#02",
-              "note": "",
-              "photo": "1PZixKjDmkZ7mvW1QP7M4I7yqfhYCmFPA"
             }
           ],
           "mother": [
@@ -339,7 +339,8 @@
             }
           ],
           "id": "PL-015-004",
-          "folder": "1WuCIZGRrUa9UmuTk-2UzZeETQFfrWLRy"
+          "folder": "1WuCIZGRrUa9UmuTk-2UzZeETQFfrWLRy",
+          "acquired": "2025.10.14"
         },
         {
           "label": "#05",
@@ -19578,7 +19579,7 @@
           "cover": "",
           "timeline": [
             {
-              "date": "2026.12.24",
+              "date": "2026.05.25",
               "tag": "",
               "note": "",
               "photo": "1vCRlcSsURTyAM6HNNaiH3AXN-olYP2DH"
