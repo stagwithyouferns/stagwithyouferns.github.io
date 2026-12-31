@@ -410,7 +410,7 @@
   }
   function cpTab() {
     var head = '<div class="card"><h2>照片分類</h2><p class="mute">還沒分類的新照片先丟進雲端硬碟「我的雲端硬碟 / 自動分類緩存」。同步後出現在這裡:左邊是新照片,右邊是建議(或你選)的個體目前最新的照片,對一下是不是同一株。' +
-      '按「採用建議」或「選植物…」指定之後,<b>下次同步</b>(每天 03:10,或到「同步」分頁手動執行)才會真的把照片搬進那個個體的雲端資料夾、出現在網站。分不出來的可以先「留在緩存」。</p>' +
+      '按「採用建議」或「選植物…」指定之後,<b>下次同步</b>(每天清晨自動,或到「同步」分頁手動執行)才會真的把照片搬進那個個體的雲端資料夾、出現在網站。分不出來的可以先「留在緩存」。</p>' +
       '<a class="btn sm" target="_blank" rel="noopener" href="' + CP_FOLDER + '">開啟雲端硬碟「自動分類緩存」資料夾</a></div>';
     if (!st.cpOk) return head + '<div class="card"><p class="bad">資料庫還沒升級。請到 Supabase → SQL Editor 執行 <b>Docs/migrations/swf_018_cache_photos.sql</b>,再回來按「重新整理」。</p></div>';
     if (st.cp === null) { cpLoad(); return head + '<div class="card"><p class="mute">讀取中…</p></div>'; }
@@ -780,7 +780,7 @@
     var pend = (st.pending || []).filter(function (x) { return x[1]; });
     var zh = { plant_notes: '介紹', sources: '來源·母株', plants: '植物封面', individuals: '個體封面', articles: '文章', about: '關於頁' };
     return '<div class="card"><h2>立即同步</h2>' +
-      '<p class="mute">每天凌晨 3:10 會自動:把網頁上的修改寫回 GitHub 的檔案 → 讀 Drive 新照片 → 更新網站。<br>' +
+      '<p class="mute">每天清晨會自動:把網頁上的修改寫回 GitHub 的檔案 → 讀 Drive 新照片 → 更新網站。排在凌晨 3:10,但 GitHub 常延後幾個小時才開始(實際多半在早上 6:30~10:30 之間),下面的紀錄會標「自動」或「手動」。<br>' +
       '想現在就跑:按下面的按鈕到 GitHub,點「Run workflow」,再按綠色的 Run workflow(「只預演」不要勾)。大約 2 分鐘完成,完成後網站重新整理就看得到。在 Drive 刪掉的照片,同步後網站也會跟著移除。</p>' +
       (repo ? '<a class="btn pri" target="_blank" href="https://github.com/' + esc(repo) + '/actions/workflows/sync.yml">到 GitHub 執行同步</a>' : '') +
       '<p class="mute" style="margin-top:12px">尚未寫回檔案的網頁修改:' + (st.pending === null ? '—'
@@ -792,6 +792,7 @@
         [['photos', '照片'], ['mother', '母株照'], ['diary', '日記'], ['individuals', '新個體'], ['plants', '新植物'], ['moved', '搬移'], ['renamed', '改名'], ['removed', '移除個體'], ['deleted', '刪除照片'], ['notes', '文字'], ['media', '介質圖']]
           .forEach(function (k) { if (s[k[0]]) parts.push(k[1] + ' ' + s[k[0]]); });
         return '<div class="row"><div class="nm">' + when(r.finished_at || r.started_at) + ' <span class="' + (r.status === 'ok' ? 'ok' : 'bad') + '">' + (r.status === 'ok' ? '成功' : esc(r.status)) + '</span>' +
+          (s.trigger === 'auto' ? ' <span class="run-by auto">自動</span>' : s.trigger === 'manual' ? ' <span class="run-by">手動</span>' : '') +
           '<small>' + (parts.join('、') || '沒有變動') + (s.inbox ? ';待確認 ' + s.inbox : '') + '</small></div></div>';
       }).join('') : '<p class="mute">還沒有紀錄。</p>') + '</div>';
   }
